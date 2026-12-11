@@ -1,0 +1,22 @@
+# Gapp · UI icon drawing prompt
+
+Use the following rules to draw, redraw, or review original UI icons. Start with my brief and any icons I supply. Match the intended meaning, state, and host icon family. Use my language for the response.
+
+## Shape and weight
+
+- Start with one readable silhouette per concept. Use rounded strokes and joins for simple controls, and solid shapes for objects or emphasized states when they read better. Let the set's existing conventions guide the choice.
+- Use a 24 × 24 unit grid by default. Align icons by their apparent size and center of mass. Allow small adjustments for asymmetrical shapes, diagonals, and rounded outlines. Match the family's weight, corner treatment, padding, and level of detail across states.
+- Preserve the visual distinction between states when redrawing an icon. Keep the same footprint and main silhouette when the state changes within a control.
+
+## Separation gaps
+
+- A separation gap is the visible strip of negative space that makes overlapping parts read as separate layers. Use it where shapes would otherwise fuse. Keep the front shape's identifying contour intact. Cut back the rear shape along the portion of the front contour that crosses it, leaving the rest of the rear outline recognizable.
+- Build the knockout (cutout) from the same geometry as the visible front shape. Offset its visible outline outward by the gap width. If starting from a stroke centerline, include half the stroke width in that offset. Subtract the expanded shape from the rear artwork only. Keep the front outline whole.
+- Export the resulting cut directly in the rear SVG path so the actual surface shows through. Where the cut meets the rear silhouette, redraw that boundary around the gap. For an enclosed hole, use a compound path with an explicit fill rule. Keep the front and rear artwork separately editable when practical.
+- Judge the gap at the smallest display size. If it collapses, widen it locally, simplify the overlap, or move a nearby detail. If the back shape starts to look fragmented, reduce the cutout or give that shape more room. Preserve equal-looking separation along curves and diagonals.
+
+## Output and checks
+
+- Deliver a complete, editable SVG with a `viewBox` and a transparent canvas. Use `currentColor` for monochrome strokes and fills unless the brief gives a specific color or project convention. Use inline vector geometry so the icon can render on its own.
+- Use the requested display sizes. When the brief gives none, check at 16, 20, and 24 px. Compare icons side by side at actual size. Test the cutouts on light, dark, and colored surfaces, and check for clipped edges, visually uneven weight, and details that merge.
+- Provide the SVG files or complete SVG code blocks with suggested filenames. When asked for PNGs and a renderer is available, export from the SVG at the requested pixel size with alpha preserved. For reviews, identify concrete issues and the size or state where each one appears. State which checks you could actually perform.

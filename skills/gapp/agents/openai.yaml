@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gapp"
+  short_description: "Draw UI icons with clear, transparent separation"
+  default_prompt: "Use $gapp to draw an editable SVG icon for two overlapping keys that stay distinct at 16 px."
