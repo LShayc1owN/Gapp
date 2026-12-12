@@ -8,7 +8,7 @@ Gapp is an Agent Skill for drawing editable SVG icons for user interfaces. Where
 
 I used Gapp while building [WhiskyMac](https://github.com/LShayc1owN/WhiskyMac), my local-first clipboard manager for macOS. Here’s how the citrus icons, four AI suggestion states, and WhiskyMac’s cocktail-glass symbol turned out.
 
-![WhiskyMac’s five citrus icons, four AI suggestion states, and cocktail-glass symbol](examples/whiskymac/preview.svg)
+![WhiskyMac’s five citrus icons, four AI suggestion states, and cocktail-glass symbol](examples/whiskymac/preview.png)
 
 - **Citrus** · [Whole lemon](examples/whiskymac/citrus/LemonFruit.svg) / [Lemon slice](examples/whiskymac/citrus/LemonSlice.svg) / [Open slice](examples/whiskymac/citrus/LemonOpenSlice.svg) / [Citrus leaves](examples/whiskymac/citrus/CitrusLeaf.svg) / [Lemon with leaves](examples/whiskymac/citrus/LemonLeaf.svg)
 - **AI Suggestions** · [Empty](examples/whiskymac/ai-suggestions/AISuggestionEmpty.svg) / [Single category](examples/whiskymac/ai-suggestions/AISuggestionSingle.svg) / [Multiple categories](examples/whiskymac/ai-suggestions/AISuggestionMultiple.svg) / [Loading](examples/whiskymac/ai-suggestions/AISuggestionLoading.svg)
