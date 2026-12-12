@@ -8,7 +8,7 @@ Gapp 是一个用于绘制可编辑 SVG 界面图标的 Agent Skill。当形状�
 
 在做 [WhiskyMac](https://github.com/LShayc1owN/WhiskyMac) 这款本地优先的 macOS 剪贴板管理器时，我用 Gapp 画了柑橘系列、AI 建议的四种状态，还有 WhiskyMac 的酒杯图标。画出来是这个效果。
 
-![WhiskyMac 的五款柑橘图标、四款 AI 建议状态图标和酒杯图标](examples/whiskymac/preview.png)
+![WhiskyMac 的五款柑橘图标、四款 AI 建议状态图标和酒杯图标](https://cdn.jsdelivr.net/gh/LShayc1owN/Gapp@ee1a56194068f96bdd5e31efb0dbf0f81c375d38/examples/whiskymac/preview.png)
 
 - **柑橘系列** · [整颗柠檬](examples/whiskymac/citrus/LemonFruit.svg) / [柠檬切片](examples/whiskymac/citrus/LemonSlice.svg) / [开口柠檬切片](examples/whiskymac/citrus/LemonOpenSlice.svg) / [柑橘叶](examples/whiskymac/citrus/CitrusLeaf.svg) / [带叶柠檬切片](examples/whiskymac/citrus/LemonLeaf.svg)
 - **AI 建议** · [无建议](examples/whiskymac/ai-suggestions/AISuggestionEmpty.svg) / [单类建议](examples/whiskymac/ai-suggestions/AISuggestionSingle.svg) / [多类建议](examples/whiskymac/ai-suggestions/AISuggestionMultiple.svg) / [加载中](examples/whiskymac/ai-suggestions/AISuggestionLoading.svg)
