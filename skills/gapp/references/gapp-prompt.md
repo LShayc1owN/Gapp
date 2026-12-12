@@ -1,6 +1,6 @@
 # Gapp · UI icon drawing prompt
 
-Use the following rules to draw, redraw, or review original UI icons. Start with my brief and any icons I supply. Match the intended meaning, state, and host icon family. Use my language for the response.
+Use the following rules to draw, redraw, organize into editable layers, or review original UI icons. Start with my brief and any icons I supply. Match the intended meaning, state, and host icon family. Use my language for the response.
 
 ## Shape and weight
 
@@ -8,11 +8,17 @@ Use the following rules to draw, redraw, or review original UI icons. Start with
 - Use a 24 × 24 unit grid by default. Align icons by their apparent size and center of mass. Allow small adjustments for asymmetrical shapes, diagonals, and rounded outlines. Match the family's weight, corner treatment, padding, and level of detail across states.
 - Preserve the visual distinction between states when redrawing an icon. Keep the same footprint and main silhouette when the state changes within a control.
 
+## Editable layers
+
+- Group meaningful components of a composite icon by default. For requested layers or parts that will be recolored, hidden, or animated independently, give each part its own named SVG group (`<g id="…">`). Use distinct, stable IDs such as `rear-key`, `front-key`, or `badge`. Keep the paths for a single component together. A simple glyph can stay as one component.
+- Order groups from back to front. Keep a transparent cutout in the rear artwork it affects, with the visible front component in its own group. If a motion brief exposes a hidden part, retain the full moving shapes in the editable source and use the requested format's supported knockout method.
+- When only reorganizing an existing SVG, preserve its composite appearance, including stacking order, inherited styles, transforms, and existing cutouts. Check the composite and isolate each requested group to verify it can be selected and edited independently. For separately requested layer files, keep the original canvas, `viewBox`, and alignment so they can be stacked without repositioning.
+
 ## Separation gaps
 
 - A separation gap is the visible strip of negative space that makes overlapping parts read as separate layers. Use it where shapes would otherwise fuse. Keep the front shape's identifying contour intact. Cut back the rear shape along the portion of the front contour that crosses it, leaving the rest of the rear outline recognizable.
 - Build the knockout (cutout) from the same geometry as the visible front shape. Offset its visible outline outward by the gap width. If starting from a stroke centerline, include half the stroke width in that offset. Subtract the expanded shape from the rear artwork only. Keep the front outline whole.
-- Export the resulting cut directly in the rear SVG path so the actual surface shows through. Where the cut meets the rear silhouette, redraw that boundary around the gap. For an enclosed hole, use a compound path with an explicit fill rule. Keep the front and rear artwork separately editable when practical.
+- Export the resulting cut directly in the rear SVG path so the actual surface shows through. Where the cut meets the rear silhouette, redraw that boundary around the gap. For an enclosed hole, use a compound path with an explicit fill rule.
 - Judge the gap at the smallest display size. If it collapses, widen it locally, simplify the overlap, or move a nearby detail. If the back shape starts to look fragmented, reduce the cutout or give that shape more room. Preserve equal-looking separation along curves and diagonals.
 
 ## Output and checks

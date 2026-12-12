@@ -6,7 +6,7 @@ An Agent Skill for drawing UI icons with transparent gaps that keep overlapping 
 
 ## 中文
 
-Gapp 可以绘制、重绘和检查界面图标。它让简单操作沿用圆头线条，让物件和强调状态用清晰的剪影，并在遮挡处挖出透底的分隔缝。默认输出可编辑的 SVG。
+Gapp 可以绘制、重绘、分图层和检查界面图标。它让简单操作沿用圆头线条，让物件和强调状态用清晰的剪影，并在遮挡处挖出透底的分隔缝。可编辑的 SVG 支持按部件分组，便于单独选中、改色或制作动效。
 
 ### 安装与使用
 
@@ -20,13 +20,13 @@ npx skills add LShayc1owN/Gapp --skill gapp -a codex
 
 > 用 $gapp 画一个下载图标，保留圆头线条，输出 24 × 24 的可编辑 SVG。
 
-> 用 $gapp 重绘这组图标。保留原来的用途与选中状态，让叠放的两把钥匙在 16 px 下也能看出前后关系。
+> 用 $gapp 把这个叠放钥匙的 SVG 拆成前钥匙和后钥匙两个可编辑图层，保留原有外观和透明分隔缝。
 
 在普通 AI 聊天中，复制[通用提示词](skills/gapp/references/gapp-prompt.md)，再附上你的图标需求或现有稿件。
 
 ## English
 
-Gapp draws, redraws, and reviews interface icons. It uses rounded strokes for simple controls, solid silhouettes where they improve recognition, and transparent cutouts to separate overlapping shapes. The default output is editable SVG.
+Gapp draws, redraws, layers, and reviews interface icons. It uses rounded strokes for simple controls, solid silhouettes where they improve recognition, and transparent cutouts to separate overlapping shapes. Its editable SVGs can group components for independent selection, recoloring, or animation.
 
 ### Install and use
 
@@ -34,7 +34,7 @@ Run the command above from your project directory. It requires Node.js and npm. 
 
 > Use $gapp to draw a download icon with rounded strokes and deliver an editable 24 × 24 SVG.
 
-> Use $gapp to redraw this icon set. Keep the original meanings and selected states, and make two overlapping keys read as separate shapes at 16 px.
+> Use $gapp to split this overlapping-keys SVG into editable front-key and rear-key layers. Preserve its appearance and transparent gap.
 
 In a regular AI chat, paste the [standalone Gapp prompt](skills/gapp/references/gapp-prompt.md) with your brief or source icons.
 
