@@ -1,43 +1,57 @@
 # Gapp
 
-**gap + app** · 用透明分隔缝画出层次清楚的 UI 图标。
+**English** · [简体中文](README.zh-CN.md)
 
-An Agent Skill for drawing UI icons with transparent gaps that keep overlapping shapes readable.
+Gapp is an Agent Skill for drawing editable SVG icons for user interfaces. Where overlapping shapes would blend together, Gapp cuts a transparent gap into the rear shape so the background shows through and each part stays recognizable.
 
-## 中文
+## What Gapp can do
 
-Gapp 可以绘制、重绘、分图层和检查界面图标。它让简单操作沿用圆头线条，让物件和强调状态用清晰的剪影，并在遮挡处挖出透底的分隔缝。可编辑的 SVG 支持按部件分组，便于单独选中、改色或制作动效。
+- **Draw and redraw icon sets.** Use rounded strokes for simple controls and solid silhouettes for objects or emphasized states. Match the set's visual weight, corners, and spacing while keeping states distinct.
+- **Create weight variants.** Request individual weights or the full nine-weight range. Each weight gets its own editable SVG with consistent alignment and layer names.
+- **Separate editable layers.** Group components by name so you can select, recolor, or animate them independently. Split an existing SVG while preserving its appearance, or request separate layer files that stack on the same canvas.
+- **Export SVG and PNG.** SVG is the editable source, with a transparent canvas and a 24 × 24 grid by default. Monochrome artwork uses `currentColor` unless the brief or project specifies a color. Gapp can also export transparent PNGs on request when a renderer is available.
+- **Review icons at display size.** Check light, dark, and colored backgrounds for disappearing gaps, merged details, clipping, and uneven weight. The default review sizes are 16, 20, and 24 px.
 
-### 安装与使用
+### Icon weights
 
-在需要使用 Gapp 的项目中运行以下命令。此方式需要 Node.js 和 npm。
+Ultralight · Thin · Light · Regular · Medium · Semibold · Bold · Heavy · Black
+
+New icons default to Regular when the brief and project leave the weight unspecified. For redraws, Gapp follows the source icon's weight unless you request a change. Find starting stroke widths and adjustments for heavier and lighter variants in the [weight guide](skills/gapp/references/gapp-prompt.md#weight-variants).
+
+## Get started in Codex
+
+From your project directory, run the following command. It requires Node.js and npm.
 
 ```sh
 npx skills add LShayc1owN/Gapp --skill gapp -a codex
 ```
 
-也可以下载本仓库，将整个 `skills/gapp` 文件夹复制到项目的 `.agents/skills/`，或复制到用户目录的 `~/.agents/skills/` 供多个项目使用。在 Codex 输入 `$gapp` 即可调用。
+To install manually, copy the entire [`skills/gapp`](skills/gapp/) folder into your project's `.agents/skills/` directory. To use it across projects, copy it into `~/.agents/skills/`.
 
-> 用 $gapp 画一个下载图标，保留圆头线条，输出 24 × 24 的可编辑 SVG。
+Use `$gapp` in Codex with your icon brief or existing SVG.
 
-> 用 $gapp 把这个叠放钥匙的 SVG 拆成前钥匙和后钥匙两个可编辑图层，保留原有外观和透明分隔缝。
+## Example prompts
 
-在普通 AI 聊天中，复制[通用提示词](skills/gapp/references/gapp-prompt.md)，再附上你的图标需求或现有稿件。
+**Draw an icon**
 
-## English
+> Use $gapp to draw a download icon with rounded strokes and export it as an editable 24 × 24 SVG.
 
-Gapp draws, redraws, layers, and reviews interface icons. It uses rounded strokes for simple controls, solid silhouettes where they improve recognition, and transparent cutouts to separate overlapping shapes. Its editable SVGs can group components for independent selection, recoloring, or animation.
+**Draw several weights**
 
-### Install and use
+> Use $gapp to draw a document-with-badge icon in Regular, Semibold, and Black. Export a separate SVG per weight and keep the transparent gap visible at 16 px.
 
-Run the command above from your project directory. It requires Node.js and npm. For manual installation, copy the entire `skills/gapp` folder to the project's `.agents/skills/` or to `~/.agents/skills/` for use across projects. Invoke it in Codex with `$gapp`.
+**Separate layers**
 
-> Use $gapp to draw a download icon with rounded strokes and deliver an editable 24 × 24 SVG.
+> Use $gapp to split this overlapping-keys SVG into editable front and rear key layers. Preserve the original appearance and transparent gap.
 
-> Use $gapp to split this overlapping-keys SVG into editable front-key and rear-key layers. Preserve its appearance and transparent gap.
+**Review an icon set**
 
-In a regular AI chat, paste the [standalone Gapp prompt](skills/gapp/references/gapp-prompt.md) with your brief or source icons.
+> Use $gapp to review these icons at 16 px on light and dark backgrounds. Flag any gaps that disappear or details that merge.
 
-## License · 许可
+## Use in a regular AI chat
+
+Paste the [standalone Gapp prompt](skills/gapp/references/gapp-prompt.md) into the chat, then add your brief or existing icons.
+
+## License
 
 [MIT](LICENSE)

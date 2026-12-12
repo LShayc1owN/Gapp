@@ -8,6 +8,26 @@ Use the following rules to draw, redraw, organize into editable layers, or revie
 - Use a 24 × 24 unit grid by default. Align icons by their apparent size and center of mass. Allow small adjustments for asymmetrical shapes, diagonals, and rounded outlines. Match the family's weight, corner treatment, padding, and level of detail across states.
 - Preserve the visual distinction between states when redrawing an icon. Keep the same footprint and main silhouette when the state changes within a control.
 
+## Weight variants
+
+Use the project's weight conventions when available. For a new icon with no specified weight, use Regular. When adapting an existing icon, treat its visual weight as the reference unless the brief calls for a change. Produce the requested weights. Use all nine for a full weight range.
+
+| Weight | 中文 | Starting stroke on a 24-unit grid |
+| --- | --- | ---: |
+| Ultralight | 极细体 | 1.00 |
+| Thin | 纤细体 | 1.25 |
+| Light | 细体 | 1.50 |
+| Regular | 常规体 | 1.75 |
+| Medium | 中黑体 | 2.00 |
+| Semibold | 中粗体 | 2.25 |
+| Bold | 粗体 | 2.55 |
+| Heavy | 特黑体 | 2.90 |
+| Black | 黑体 | 3.25 |
+
+- Use the stroke values as starting points for outlined icons without a reference. Adjust stroke widths around the same centerlines. For filled icons, redraw the outer and inner contours to change optical weight while preserving the silhouette and recognizable openings.
+- Keep the same `viewBox`, visual alignment, and named layer structure across weights. Rebuild the knockout against the front outline of each weight. In heavier variants, open up holes or widen separation gaps where the added weight would close them. In lighter variants, simplify fine detail as needed.
+- Export each requested weight as its own editable SVG, following the project's naming convention or using names such as `download-regular.svg` and `download-black.svg`. Compare the variants side by side at the smallest target size. Check that each successive weight reads heavier and that holes and intentional gaps still show the background.
+
 ## Editable layers
 
 - Group meaningful components of a composite icon by default. For requested layers or parts that will be recolored, hidden, or animated independently, give each part its own named SVG group (`<g id="…">`). Use distinct, stable IDs such as `rear-key`, `front-key`, or `badge`. Keep the paths for a single component together. A simple glyph can stay as one component.
