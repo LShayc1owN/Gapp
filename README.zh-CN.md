@@ -4,6 +4,16 @@
 
 Gapp 是一个用于绘制可编辑 SVG 界面图标的 Agent Skill。当形状重叠、难以分辨时，Gapp 会在后方形状上挖出透明分隔缝，让背景透出来，也让各个部件保持清晰。
 
+## 我用 Gapp 给 WhiskyMac 画了什么
+
+在做 [WhiskyMac](https://github.com/LShayc1owN/WhiskyMac) 这款本地优先的 macOS 剪贴板管理器时，我用 Gapp 画了柑橘系列、AI 建议的四种状态，还有 WhiskyMac 的酒杯图标。画出来是这个效果。
+
+![WhiskyMac 的五款柑橘图标、四款 AI 建议状态图标和酒杯图标](examples/whiskymac/preview.svg)
+
+- **柑橘系列** · [整颗柠檬](examples/whiskymac/citrus/LemonFruit.svg) / [柠檬切片](examples/whiskymac/citrus/LemonSlice.svg) / [开口柠檬切片](examples/whiskymac/citrus/LemonOpenSlice.svg) / [柑橘叶](examples/whiskymac/citrus/CitrusLeaf.svg) / [带叶柠檬切片](examples/whiskymac/citrus/LemonLeaf.svg)
+- **AI 建议** · [无建议](examples/whiskymac/ai-suggestions/AISuggestionEmpty.svg) / [单类建议](examples/whiskymac/ai-suggestions/AISuggestionSingle.svg) / [多类建议](examples/whiskymac/ai-suggestions/AISuggestionMultiple.svg) / [加载中](examples/whiskymac/ai-suggestions/AISuggestionLoading.svg)
+- **WhiskyMac** · [酒杯图标](examples/whiskymac/WhiskyMac.svg)
+
 ## Gapp 能做什么
 
 - **绘制和重绘图标集**。简单控件用圆头线条，物件或强调状态可用实心剪影。沿用图标集的视觉粗细、圆角和留白，保持各个状态清晰可辨。
@@ -34,19 +44,19 @@ npx skills add LShayc1owN/Gapp --skill gapp -a codex
 
 **绘制图标**
 
-> 用 $gapp 画一个圆头线条的下载图标，输出为 24 × 24 的可编辑 SVG。
+> 用 $gapp 画一整颗带两片叠放叶子的柠檬，叶形参考 `CitrusLeaf.svg`，输出为 24 × 24 的可编辑 SVG。
 
 **绘制多种字重**
 
-> 用 $gapp 画一个带徽标的文档图标，输出常规体、中粗体和黑体三个独立 SVG，让透明分隔缝在 16 px 下依然可见。
+> 用 $gapp 把 `LemonLeaf.svg` 重绘成常规体、中粗体和黑体三个独立 SVG，让叶片和柠檬切片之间的透明分隔缝在 16 px 下依然可见。
 
 **拆分图层**
 
-> 用 $gapp 把这个叠放钥匙的 SVG 拆成前后两把钥匙的可编辑图层，保留原有外观和透明分隔缝。
+> 用 $gapp 把 `WhiskyMac.svg` 里的酒杯、柠檬切片和香气曲线分别导出为可编辑的 SVG。保留原画布和对齐，让三个文件能直接叠在一起。
 
 **检查图标集**
 
-> 用 $gapp 检查这组图标在 16 px 时的效果，分别查看浅色和深色背景，指出看不清的分隔缝或挤在一起的细节。
+> 用 $gapp 在浅色和深色背景上检查四个 AI 建议图标在 16 px 下的效果，确认各状态能区分，并指出消失的分隔缝。
 
 ## 在普通 AI 聊天中使用
 
@@ -54,4 +64,4 @@ npx skills add LShayc1owN/Gapp --skill gapp -a codex
 
 ## 许可证
 
-[MIT](LICENSE)
+Gapp 采用 [MIT 许可证](LICENSE)。[WhiskyMac 图标版权说明](examples/whiskymac/NOTICE.md)

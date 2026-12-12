@@ -4,6 +4,16 @@
 
 Gapp is an Agent Skill for drawing editable SVG icons for user interfaces. Where overlapping shapes would blend together, Gapp cuts a transparent gap into the rear shape so the background shows through and each part stays recognizable.
 
+## Gapp in WhiskyMac
+
+I used Gapp while building [WhiskyMac](https://github.com/LShayc1owN/WhiskyMac), my local-first clipboard manager for macOS. Here’s how the citrus icons, four AI suggestion states, and WhiskyMac’s cocktail-glass symbol turned out.
+
+![WhiskyMac’s five citrus icons, four AI suggestion states, and cocktail-glass symbol](examples/whiskymac/preview.svg)
+
+- **Citrus** · [Whole lemon](examples/whiskymac/citrus/LemonFruit.svg) / [Lemon slice](examples/whiskymac/citrus/LemonSlice.svg) / [Open slice](examples/whiskymac/citrus/LemonOpenSlice.svg) / [Citrus leaves](examples/whiskymac/citrus/CitrusLeaf.svg) / [Lemon with leaves](examples/whiskymac/citrus/LemonLeaf.svg)
+- **AI Suggestions** · [Empty](examples/whiskymac/ai-suggestions/AISuggestionEmpty.svg) / [Single category](examples/whiskymac/ai-suggestions/AISuggestionSingle.svg) / [Multiple categories](examples/whiskymac/ai-suggestions/AISuggestionMultiple.svg) / [Loading](examples/whiskymac/ai-suggestions/AISuggestionLoading.svg)
+- **WhiskyMac** · [Cocktail glass](examples/whiskymac/WhiskyMac.svg)
+
 ## What Gapp can do
 
 - **Draw and redraw icon sets.** Use rounded strokes for simple controls and solid silhouettes for objects or emphasized states. Match the set's visual weight, corners, and spacing while keeping states distinct.
@@ -34,19 +44,19 @@ Use `$gapp` in Codex with your icon brief or existing SVG.
 
 **Draw an icon**
 
-> Use $gapp to draw a download icon with rounded strokes and export it as an editable 24 × 24 SVG.
+> Use $gapp to draw a whole lemon with two overlapping leaves. Match the leaf shapes in `CitrusLeaf.svg` and export an editable 24 × 24 SVG.
 
 **Draw several weights**
 
-> Use $gapp to draw a document-with-badge icon in Regular, Semibold, and Black. Export a separate SVG per weight and keep the transparent gap visible at 16 px.
+> Use $gapp to redraw `LemonLeaf.svg` in Regular, Semibold, and Black. Export a separate SVG per weight and keep the gaps between the leaves and the slice visible at 16 px.
 
 **Separate layers**
 
-> Use $gapp to split this overlapping-keys SVG into editable front and rear key layers. Preserve the original appearance and transparent gap.
+> Use $gapp to export the glass, lemon slice, and aroma curves in `WhiskyMac.svg` as separate editable SVGs. Keep the original canvas and alignment so the files stack together.
 
 **Review an icon set**
 
-> Use $gapp to review these icons at 16 px on light and dark backgrounds. Flag any gaps that disappear or details that merge.
+> Use $gapp to review all four AI Suggestions icons at 16 px on light and dark backgrounds. Check that each state stays distinct and flag any gaps that disappear.
 
 ## Use in a regular AI chat
 
@@ -54,4 +64,4 @@ Paste the [standalone Gapp prompt](skills/gapp/references/gapp-prompt.md) into t
 
 ## License
 
-[MIT](LICENSE)
+Gapp is licensed under [MIT](LICENSE). [WhiskyMac artwork credits](examples/whiskymac/NOTICE.md)
