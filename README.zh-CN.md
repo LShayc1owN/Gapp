@@ -25,7 +25,7 @@ Gapp Free 是一个免费开源的 Agent Skill，用于绘制和编辑静态 SVG
 
 ## Gapp Pro 动效示例
 
-Gapp Pro 支持进度联动、加载循环和状态转场。[在 Agensi 购买 Gapp Pro](https://www.agensi.io/skills/gapp-ui-icon-designer)
+Gapp Pro 是付费版，支持进度联动、加载循环和状态转场。[在 Agensi 购买 Gapp Pro](https://www.agensi.io/skills/gapp-pro)
 
 | WhiskyMac AI 建议加载动画 | 仿 Apple 风格的计时器 |
 | :---: | :---: |

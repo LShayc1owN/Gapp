@@ -25,7 +25,7 @@ I used Gapp while building [WhiskyMac](https://github.com/LShayc1owN/WhiskyMac),
 
 ## Gapp Pro motion demos
 
-Gapp Pro adds progress-driven icons, loading loops, and state transitions. [Get Gapp Pro on Agensi](https://www.agensi.io/skills/gapp-ui-icon-designer)
+Gapp Pro is the paid edition for progress-driven icons, loading loops, and state transitions. [Get Gapp Pro on Agensi](https://www.agensi.io/skills/gapp-pro)
 
 | WhiskyMac AI Suggestions loader | Apple-style timer |
 | :---: | :---: |
