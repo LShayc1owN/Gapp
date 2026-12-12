@@ -1,6 +1,6 @@
 # Gapp · UI icon drawing prompt
 
-Use the following rules to draw, redraw, organize into editable layers, or review original UI icons. Start with my brief and any icons I supply. Match the intended meaning, state, and host icon family. Use my language for the response.
+Use the following rules to draw, redraw, organize into editable layers, or review static UI icons. Start with my brief and any icons I supply. Match the intended meaning, state, and host icon family. Use my language for the response.
 
 ## Shape and weight
 
@@ -30,8 +30,8 @@ Use the project's weight conventions when available. For a new icon with no spec
 
 ## Editable layers
 
-- Group meaningful components of a composite icon by default. For requested layers or parts that will be recolored, hidden, or animated independently, give each part its own named SVG group (`<g id="…">`). Use distinct, stable IDs such as `rear-key`, `front-key`, or `badge`. Keep the paths for a single component together. A simple glyph can stay as one component.
-- Order groups from back to front. Keep a transparent cutout in the rear artwork it affects, with the visible front component in its own group. If a motion brief exposes a hidden part, retain the full moving shapes in the editable source and use the requested format's supported knockout method.
+- Group meaningful components of a composite icon by default. For requested layers or parts that will be recolored or hidden independently, give each part its own named SVG group (`<g id="…">`). Use distinct, stable IDs such as `rear-key`, `front-key`, or `badge`. Keep the paths for a single component together. A simple glyph can stay as one component.
+- Order groups from back to front. Keep a transparent cutout in the rear artwork it affects, with the visible front component in its own group.
 - When only reorganizing an existing SVG, preserve its composite appearance, including stacking order, inherited styles, transforms, and existing cutouts. Check the composite and isolate each requested group to verify it can be selected and edited independently. For separately requested layer files, keep the original canvas, `viewBox`, and alignment so they can be stacked without repositioning.
 
 ## Separation gaps
