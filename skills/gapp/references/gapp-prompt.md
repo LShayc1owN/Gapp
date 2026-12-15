@@ -2,6 +2,8 @@
 
 Use the following rules to draw, redraw, organize into editable layers, or review static UI icons. Start with my brief and any icons I supply. Match the intended meaning, state, and host icon family. Use my language for the response.
 
+Follow the design standard and delivery format I name. Apply the project's existing asset conventions when they specify a format. For an ordinary icon with no target format, deliver a portable SVG. When the choice affects integration, ask which format to deliver. If I request Apple custom SF Symbols, use its template format and Xcode Symbol Image Set packaging. Use the installed Gapp SF Symbols guide when available.
+
 ## Shape and weight
 
 - Start with one readable silhouette per concept. Use rounded strokes and joins for simple controls, and solid shapes for objects or emphasized states when they read better. Let the set's existing conventions guide the choice.
@@ -30,7 +32,7 @@ Use the project's weight conventions when available. For a new icon with no spec
 
 ## Editable layers
 
-- Group meaningful components of a composite icon by default. For requested layers or parts that will be recolored or hidden independently, give each part its own named SVG group (`<g id="…">`). Use distinct, stable IDs such as `rear-key`, `front-key`, or `badge`. Keep the paths for a single component together. A simple glyph can stay as one component.
+- Build every icon in editable layers by default. For portable SVG, put each independently editable component in its own named group (`<g id="…">`). Use one named group such as `body` even for a single-part icon. Give layers stable names across weights, sizes, and states, and keep the paths of each component together. Use the target format's layer structure for native assets.
 - Order groups from back to front. Keep a transparent cutout in the rear artwork it affects, with the visible front component in its own group.
 - When only reorganizing an existing SVG, preserve its composite appearance, including stacking order, inherited styles, transforms, and existing cutouts. Check the composite and isolate each requested group to verify it can be selected and edited independently. For separately requested layer files, keep the original canvas, `viewBox`, and alignment so they can be stacked without repositioning.
 
@@ -43,6 +45,6 @@ Use the project's weight conventions when available. For a new icon with no spec
 
 ## Output and checks
 
-- Deliver a complete, editable SVG with a `viewBox` and a transparent canvas. Use `currentColor` for monochrome strokes and fills unless the brief gives a specific color or project convention. Use inline vector geometry so the icon can render on its own.
+- Deliver a complete, editable SVG with a `viewBox` and a transparent canvas. Use `currentColor` for monochrome strokes and fills unless the brief gives a specific color or project convention. Use inline vector geometry so the icon can render on its own. Keep the layered source alongside raster exports.
 - Use the requested display sizes. When the brief gives none, check at 16, 20, and 24 px. Compare icons side by side at actual size. Test the cutouts on light, dark, and colored surfaces, and check for clipped edges, visually uneven weight, and details that merge.
 - Provide the SVG files or complete SVG code blocks with suggested filenames. When asked for PNGs and a renderer is available, export from the SVG at the requested pixel size with alpha preserved. For reviews, identify concrete issues and the size or state where each one appears. State which checks you could actually perform.

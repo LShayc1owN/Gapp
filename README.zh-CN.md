@@ -25,7 +25,7 @@ Gapp Free 是一个免费开源的 Agent Skill，用于绘制和编辑静态 SVG
 
 ## Gapp Pro 动效示例
 
-Gapp Pro 是付费版，支持进度联动、加载循环和状态转场。[在 Agensi 购买 Gapp Pro](https://www.agensi.io/skills/gapp-pro)
+Gapp Pro 是 Gapp Free 的付费动效扩展，可为分层图标添加进度联动、加载循环和状态转场。 [在 Agensi 购买 Gapp Pro](https://www.agensi.io/skills/gapp-pro)
 
 | WhiskyMac AI 建议加载动画 | 仿 Apple 风格的计时器 |
 | :---: | :---: |
@@ -37,8 +37,9 @@ Gapp Pro 是付费版，支持进度联动、加载循环和状态转场。[在 
 
 - **绘制和重绘图标集**。简单控件用圆头线条，物件或强调状态可用实心剪影。沿用图标集的视觉粗细、圆角和留白，保持各个状态清晰可辨。
 - **制作多字重变体**。可指定其中几档，也可生成完整九档。每档输出独立的可编辑 SVG，并保持对齐和图层命名一致。
-- **拆分可编辑图层**。将部件放入命名分组，方便单独选中和改色。可保留原有外观拆分现有 SVG，也可将各层导出为独立文件，按同一画布直接叠放。
+- **默认分层制作**。新绘或重绘的图标都有命名图层，单部件图标也保留一层。可保留原有外观拆分现有 SVG，也可将各层导出为独立文件，按同一画布直接叠放。
 - **导出 SVG 和 PNG**。默认交付可编辑的静态 SVG，使用透明画布和 24 × 24 网格。需求和项目都未指定颜色时，单色图标使用 `currentColor`。有可用渲染器时，也可按需导出透明背景的 PNG。
+- **选择交付规范**。可选通用 SVG、Apple 自定义 SF Symbols，或按你提供的设计系统规范制作。选择 SF Symbols 时，交付符号模板 SVG 和 Xcode `.symbolset`。 [SF Symbols 制作指南](skills/gapp/references/sf-symbols.md)
 - **按实际显示尺寸检查图标**。在浅色、深色和彩色背景下检查分隔缝消失、细节粘连、边缘裁切和视觉粗细不均等问题。默认检查 16、20 和 24 px。
 
 ### 图标字重
@@ -74,6 +75,10 @@ npx skills add LShayc1owN/Gapp --skill gapp -a claude-code
 **绘制图标**
 
 > 用 gapp 技能画一整颗带两片叠放叶子的柠檬，叶形参考 `CitrusLeaf.svg`，输出为 24 × 24 的可编辑 SVG。
+
+**制作自定义 SF Symbol**
+
+> 用 gapp 技能按 Apple SF Symbols 规范画一颗柠檬，提供极细、常规和黑体三个插值母版，交付可变模板 SVG 和 Xcode Symbol Image Set。
 
 **绘制多种字重**
 

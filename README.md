@@ -25,7 +25,7 @@ I used Gapp while building [WhiskyMac](https://github.com/LShayc1owN/WhiskyMac),
 
 ## Gapp Pro motion demos
 
-Gapp Pro is the paid edition for progress-driven icons, loading loops, and state transitions. [Get Gapp Pro on Agensi](https://www.agensi.io/skills/gapp-pro)
+Gapp Pro is the paid motion extension for Gapp Free. It adds progress-driven icons, loading loops, and state transitions to layered artwork. [Get Gapp Pro on Agensi](https://www.agensi.io/skills/gapp-pro)
 
 | WhiskyMac AI Suggestions loader | Apple-style timer |
 | :---: | :---: |
@@ -37,8 +37,9 @@ Gapp Pro is the paid edition for progress-driven icons, loading loops, and state
 
 - **Draw and redraw icon sets.** Use rounded strokes for simple controls and solid silhouettes for objects or emphasized states. Match the set's visual weight, corners, and spacing while keeping states distinct.
 - **Create weight variants.** Request individual weights or the full nine-weight range. Each weight gets its own editable SVG with consistent alignment and layer names.
-- **Separate editable layers.** Group components by name so you can select and recolor them independently. Split an existing SVG while preserving its appearance, or request separate layer files that stack on the same canvas.
+- **Editable layers by default.** Every new or redrawn icon has named layers. A single-part icon gets one layer. You can also split an existing SVG while preserving its appearance or request separate files that stack on the same canvas.
 - **Export SVG and PNG.** Gapp defaults to a static, editable SVG with a transparent canvas on a 24 × 24 grid. Monochrome artwork uses `currentColor` unless the brief or project specifies a color. Gapp can also export transparent PNGs on request when a renderer is available.
+- **Choose a delivery standard.** Request portable SVG, Apple custom SF Symbols, or a spec from your design system. The SF Symbols option delivers a template SVG and an Xcode `.symbolset`. [SF Symbols workflow](skills/gapp/references/sf-symbols.md)
 - **Review icons at display size.** Check light, dark, and colored backgrounds for disappearing gaps, merged details, clipping, and uneven weight. The default review sizes are 16, 20, and 24 px.
 
 ### Icon weights
@@ -74,6 +75,10 @@ In your agent, ask for the `gapp` skill and include your brief or source SVG. Yo
 **Draw an icon**
 
 > Use the gapp skill to draw a whole lemon with two overlapping leaves. Match the leaf shapes in `CitrusLeaf.svg` and export an editable 24 × 24 SVG.
+
+**Build a custom SF Symbol**
+
+> Use the gapp skill to draw a lemon as an Apple custom SF Symbol. Deliver a variable template SVG and an Xcode Symbol Image Set with Ultralight, Regular, and Black masters.
 
 **Draw several weights**
 
